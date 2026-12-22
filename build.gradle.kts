@@ -48,7 +48,7 @@ dependencies {
     testImplementation("org.testcontainers:testcontainers-activemq")
     testImplementation("org.testcontainers:testcontainers-junit-jupiter")
     testImplementation("org.testcontainers:testcontainers-postgresql")
-    testImplementation("com.icegreen:greenmail:2.1.17")
+    testImplementation("com.icegreen:greenmail:2.1.18")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
